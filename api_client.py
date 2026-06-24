@@ -6,7 +6,6 @@ HEADERS = {
     "x-api-key": "free_user_3DlMlTJEai0AWD9gw6DvADtOxi6"
 }
 
-
 def get_users():
     return requests.get(
         f"{BASE_URL}/users",
@@ -48,6 +47,7 @@ def delete_user(user_id):
 
 
 def login(email, password):
+
     data = {
         "email": email,
         "password": password
